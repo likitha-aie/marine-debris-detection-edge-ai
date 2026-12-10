@@ -1,0 +1,11 @@
+# Core verified dependencies inferred from the documented YOLOv8n Segmentation,
+# OpenCV preprocessing, and Raspberry Pi 5 USB camera pipeline.
+#
+# Exact package versions and additional utilities (e.g., PyTorch, Matplotlib,
+# system monitoring packages) should be exported directly from the original
+# training and Raspberry Pi 5 deployment environments using:
+#     pip freeze > requirements.txt
+
+ultralytics
+opencv-python
+numpy

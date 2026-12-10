@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Original datasets & captured trial image directories (do not upload raw datasets)
+/data/
+/dataset/
+/datasets/
+SeaClear*/
+Clear_Water/
+Salt_Water/
+Salt_Blue_Water/
+
+# Large model weights & training run artifacts (do not upload large binaries)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.weights
+weights/
+checkpoints/
+runs/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+
+# Environment variables, credentials & keys
+.env
+.env.*
+*.key
+*.pem
+*secrets*
+*credentials*
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
